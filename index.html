@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shahzain's Site with Background</title>
+    <style>
+        body, html {
+            margin: 0; padding: 0;
+            width: 100%; height: 100%;
+            overflow: hidden;
+            
+            /* --- Responsive Fullscreen Background --- */
+            background-image: url('image_4.jpg'); /* Replace with your image file name */
+            background-size: cover;    /* Scale the image to cover the entire background */
+            background-position: center; /* Center the image */
+            background-repeat: no-repeat; /* Do not repeat the image */
+            background-attachment: fixed; /* Keep the background fixed during scroll */
+            background-color: #020111; /* Fallback color */
+        }
+
+        canvas {
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        /* Updated Popup to house Video */
+        #popup {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            z-index: 999;
+            background: rgba(255, 255, 255, 0.07);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px);
+            border: 1px solid rgba(20, 20, 20, 0.2);
+            padding: 20px;
+            border-radius: 30px;
+            color: white;
+            text-align: center;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            width: 200px; /* Adjusted for vertical video */
+        }
+
+        .video-container {
+            width: 100%;
+            border-radius: 205px;
+            overflow: hidden;
+            margin-bottom: 5px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .name {
+            color: #00d4ff;
+            font-weight: bold;
+            display: block;
+            font-size: 1.0rem;
+            text-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+            margin-top: 1px;
+        }
+    </style>
+</head>
+<body>
+
+    <canvas id="canvas"></canvas>
+
+    <div id="popup">
+        <div class="video-container">
+            <!-- Replace 'video.mp4' with your actual video file path -->
+            <video autoplay muted loop playsinline>
+                <source src="video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        <h1>𝖂𝖊𝖑𝖑𝖈𝖔𝖒𝖊</h1>
+        <p>𝕿𝖍𝖎𝖘 𝖘𝖎𝖙𝖊 𝖇𝖊𝖑𝖔𝖓𝖌𝖘 𝖙𝖔 𝕸𝖗.𝕯𝖊𝖛𝖎𝖑</p>
+		<p1>ℭ𝔬𝔫𝔱𝔞𝔠𝔱:</p1>
+		<a href="https://t.me/yourusern" class="telegram-btn" target="_blank">Telegram</a>
+
+<style>
+/* Add this to your <style> section */
+.telegram-btn {
+    display: inline-block;
+    margin-top: 0px;
+    padding: 12px 30px;
+    background: linear-gradient(135deg, #0088cc 0%, #24A1DE 100%);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 136, 204, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+.telegram-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(0, 136, 204, 0.5);
+    background: linear-gradient(135deg, #24A1DE 0%, #0088cc 100%);
+    filter: brightness(1.1);
+}
+
+.telegram-btn:active {
+    transform: translateY(-1px);
+}
+.telegram-btn {
+    animation: pulse 2s infinite;
+}
+</style>
+<a href="https://wa.me/yourphonenumber" class="whatsapp-btn" target="_blank">WhatsApp</a>
+
+<style>
+.whatsapp-btn {
+    display: inline-block;
+    margin-top: 1px;
+    padding: 12px 30px;
+    /* Vibrant Parrot Green Gradient */
+    background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    width: 85px; /* Matching width for symmetry */
+}
+
+.whatsapp-btn:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(37, 211, 102, 0.5);
+    background: linear-gradient(135deg, #32E875 0%, #128C7E 100%);
+    filter: brightness(1.1);
+}
+
+/* Optional: Subtle pulse effect */
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+    70% { box-shadow: 0 0 0 10px rgba(37, 211, 102, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+}
+.whatsapp-btn {
+    animation: pulse 2s infinite;
+}
+</style>
+    </div>
+
+   
+</body>
+</html>
